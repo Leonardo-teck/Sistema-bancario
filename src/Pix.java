@@ -1,4 +1,3 @@
-package PACKAGE_NAME;
-
-public class Pix {
+public interface Pix {
+    void fazerPix(double valor);
 }
